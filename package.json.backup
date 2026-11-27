@@ -1,0 +1,10 @@
+{
+  "name": "johnarvinplaresan-workspace",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix ./johnarvinplaresan run dev",
+    "build": "npm --prefix ./johnarvinplaresan run build",
+    "preview": "npm --prefix ./johnarvinplaresan run preview",
+    "astro": "npm --prefix ./johnarvinplaresan run astro"
+  }
+}
